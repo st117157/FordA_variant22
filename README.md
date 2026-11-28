@@ -37,3 +37,27 @@ python main.py --epochs 35 --seed 42 --threads 2
 | Inception-11-21-41  | 0.933544 |            0.935961 |  0.983486 |
 | Inception-11-11-11  | 0.876817 |            0.878606 |  0.956076 |
 | Inception-single-11 | 0.883371 |            0.883687 |  0.961324 |
+
+
+## Визуализация результатов
+
+### Временные ряды и спектральный анализ
+
+![Signals and PSD](results/signals_psd.png)
+
+### ROC-кривые и абляционное исследование
+
+![ROC and ablation](results/roc_ablation.png)
+
+## Проверка обученных моделей
+
+```bash
+python evaluate_saved.py
+```
+
+## Отчёт
+
+- [Отчёт PDF](report/report.pdf)
+- [Исходный код LaTeX](report/report.tex)
+
+Для компиляции отчёта используется XeLaTeX.
