@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "epochs": 35,
+  "train": 1600,
+  "validation": 400,
+  "official_test": true,
+  "seconds": 24.35544402399998,
+  "torch": "2.10.0+cpu",
+  "threads": 2,
+  "test_count": 1320,
+  "test_class_counts": [
+    681,
+    639
+  ],
+  "test_evaluation_seconds": 0.8522641409999778,
+  "test_sha256": "7b63a092ed190cb9a056941377d315cc7c806aad585426a0c04dacec01ecfc71",
+  "evaluation": "saved checkpoints; validation predictions verified"
+}
