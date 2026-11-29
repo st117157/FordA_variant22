@@ -43,21 +43,37 @@ python main.py --epochs 35 --seed 42 --threads 2
 
 ### Временные ряды и спектральный анализ
 
-![Signals and PSD](results/signals_psd.png)
+![Временные ряды и спектры](results/signals_psd.png)
 
 ### ROC-кривые и абляционное исследование
 
-![ROC and ablation](results/roc_ablation.png)
+![ROC и F1](results/roc_ablation.png)
 
-## Проверка обученных моделей
+### Матрицы ошибок
+
+![Матрицы ошибок на TEST](results/confusion_matrices_test.png)
+
+[Матрицы на валидации](results/confusion_matrices_validation.png) · [Численные значения TN, FP, FN, TP](results/confusion_matrices.csv).
+Строки — истинные классы, столбцы — прогнозы; доли нормированы внутри каждого истинного класса. Порог 0,5. Класс +1 условно положительный. Основная модель допускает 120 ошибок, CNN — 149, лучшая конфигурация — 84 из 1320.
+
+## Проверка обученных моделей и построение матриц
 
 ```bash
 python evaluate_saved.py
+python confusion_matrices.py
 ```
+
+Скрипт матриц не обучает модели и сверяет рассчитанные метрики с `metrics.csv`.
 
 ## Отчёт
 
 - [Отчёт PDF](report/report.pdf)
 - [Исходный код LaTeX](report/report.tex)
 
-Для компиляции отчёта используется XeLaTeX.
+Оформление адаптировано к ГОСТ 7.32–2017 для учебного отчёта. Реквизиты титульного листа необходимо заполнить. Для компиляции используется XeLaTeX (Times New Roman, при его отсутствии — Tinos):
+
+```bash
+cd report
+xelatex report.tex
+xelatex report.tex
+```
